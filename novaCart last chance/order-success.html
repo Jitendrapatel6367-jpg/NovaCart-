@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Order Successful - NovaCart</title>
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<section class="success-page">
+
+<div class="success-box">
+
+<i class="fa-solid fa-circle-check"></i>
+
+<h1>Order Placed Successfully!</h1>
+
+<p>
+
+Thank you for shopping with NovaCart.
+
+</p>
+
+<h2 id="orderId"></h2>
+
+<div class="success-buttons">
+
+<a href="index.html">
+
+<button class="home-btn">
+
+Continue Shopping
+
+</button>
+
+</a>
+
+<a href="orders.html">
+
+<button class="order-btn">
+
+My Orders
+
+</button>
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+let order = localStorage.getItem("lastOrder");
+
+document.getElementById("orderId").innerHTML =
+"Order ID : " + order;
+
+</script>
+
+</body>
+
+</html>

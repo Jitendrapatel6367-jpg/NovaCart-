@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NovaCart - Checkout</title>
+
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header class="top-header">
+
+<div class="logo">
+
+<a href="index.html">
+
+<h2>NovaCart</h2>
+
+</a>
+
+</div>
+
+<div class="header-icons">
+
+<a href="wishlist.html" class="icon-box">
+
+<i class="fa-regular fa-heart"></i>
+
+</a>
+
+<a href="cart.html" class="icon-box">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+</a>
+
+</div>
+
+</header>
+
+<nav class="navbar">
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="products.html">Products</a></li>
+
+<li><a href="cart.html">Cart</a></li>
+
+<li><a href="checkout.html" class="active">Checkout</a></li>
+
+</ul>
+
+</nav>
+
+<section class="checkout-page">
+
+<h1>Checkout</h1>
+
+<div class="checkout-container">
+
+<div class="checkout-form">
+
+<h2>Delivery Details</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Mobile Number" required>
+
+<textarea placeholder="Full Address" rows="4" required></textarea>
+
+<div class="row">
+
+<input type="text" placeholder="City" required>
+
+<input type="text" placeholder="State" required>
+
+</div>
+
+<div class="row">
+
+<input type="text" placeholder="PIN Code" required>
+
+<input type="text" placeholder="Country" value="India">
+
+</div>
+
+<a href="payment.html">
+
+<button type="button" class="checkout-btn">
+
+Proceed To Payment
+
+</button>
+
+</a>
+
+</form>
+
+</div>
+
+<div class="order-summary">
+
+<h2>Order Summary</h2>
+
+<div id="checkoutItems">
+
+<!-- JS -->
+
+</div>
+
+<h3 id="checkoutTotal">
+
+Total : ₹0
+
+</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="copyright">
+
+© 2026 NovaCart All Rights Reserved
+
+</div>
+
+</footer>
+
+<script src="assets/js/checkout.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1835 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NovaCart - Premium Shopping</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="top-header">
+
+    <div class="logo">
+        <a href="index.html">
+            <h2>NovaCart</h2>
+        </a>
+    </div>
+
+
+    <div class="search-box">
+
+        <select>
+            <option>All</option>
+            <option>Mobiles</option>
+            <option>Laptop</option>
+            <option>Fashion</option>
+            <option>Electronics</option>
+            <option>Gaming</option>
+        </select>
+
+        <input
+            type="text"
+            placeholder="Search Products">
+
+        <button>
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+    </div>
+
+
+    <div class="header-icons">
+
+        <a href="login.html" class="icon-box">
+
+            <i class="fa-regular fa-user"></i>
+
+            <p>
+                Hello,<br>
+                Sign In
+            </p>
+
+        </a>
+
+
+        <a href="wishlist.html" class="icon-box">
+
+            <i class="fa-regular fa-heart"></i>
+
+            <span id="wishCount">0</span>
+
+        </a>
+
+
+        <a href="cart.html" class="icon-box">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <span id="cartCount">0</span>
+
+        </a>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<nav class="navbar">
+
+    <ul>
+
+        <li>
+            <a href="index.html">Home</a>
+        </li>
+
+        <li>
+            <a href="products.html">Products</a>
+        </li>
+
+        <li>
+            <a href="categories.html">Categories</a>
+        </li>
+
+        <li>
+            <a href="deals.html">Today's Deals</a>
+        </li>
+
+        <li>
+            <a href="new-arrivals.html">New Arrivals</a>
+        </li>
+
+        <li>
+            <a href="wishlist.html">Wishlist</a>
+        </li>
+
+        <li>
+            <a href="cart.html">Cart</a>
+        </li>
+
+        <li>
+            <a href="checkout.html">Checkout</a>
+        </li>
+
+        <li>
+            <a href="payment.html">Payment</a>
+        </li>
+
+        <li>
+            <a href="prodect-detail.html">Product Detail</a>
+        </li>
+
+        <li>
+            <a href="support.html">Support</a>
+        </li>
+
+        <li>
+            <a href="about.html">About Us</a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero">
+
+    <div class="hero-left">
+
+        <span class="offer-badge">
+            🔥 LIMITED TIME OFFER
+        </span>
+
+        <h1>
+            Mega Electronics Festival
+        </h1>
+
+        <h2>
+            UP TO 70% OFF
+        </h2>
+
+        <p>
+            Shop the latest Mobiles, Laptops, Watches,
+            Gaming Accessories and more at unbeatable prices.
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a href="products.html">
+                <button class="shop-btn">
+                    Shop Now
+                </button>
+            </a>
+
+            <a href="deals.html">
+                <button class="deal-btn">
+                    View Deals
+                </button>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-right">
+
+        <img
+            id="slider"
+            src="assets/image/hero/hero1.png"
+            alt="Hero Banner">
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     POPULAR CATEGORIES
+===================================================== -->
+
+<section class="category-section">
+
+    <h2>
+        Popular Categories
+    </h2>
+
+
+    <div class="category-grid">
+
+        <div class="category-card">
+            <img src="assets/image/mobile.png" alt="Mobiles">
+            <h3>Mobiles</h3>
+        </div>
+
+
+        <div class="category-card">
+            <img src="assets/image/leptop.png" alt="Laptops">
+            <h3>Laptops</h3>
+        </div>
+
+
+        <div class="category-card">
+            <img src="assets/image/watch.png" alt="Watches">
+            <h3>Watches</h3>
+        </div>
+
+
+        <div class="category-card">
+            <img src="assets/image/shoes.png" alt="Shoes">
+            <h3>Shoes</h3>
+        </div>
+
+
+        <div class="category-card">
+            <img src="assets/image/fashion.png" alt="Fashion">
+            <h3>Fashion</h3>
+        </div>
+
+
+        <div class="category-card">
+            <img src="assets/image/headphone.png" alt="Headphones">
+            <h3>Headphones</h3>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     TRENDING PRODUCTS
+===================================================== -->
+
+<section class="products">
+
+    <h2>
+        Trending Products
+    </h2>
+
+
+    <div class="product-grid">
+
+
+        <!-- TRENDING 1 -->
+
+        <div class="product-card">
+
+            <span class="discount">
+                -35%
+            </span>
+
+            <img
+                src="assets/image/iphone.png"
+                alt="Apple iPhone">
+
+            <h3>
+                Apple iPhone
+            </h3>
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            <div class="price">
+
+                ₹59999
+
+                <del>
+                    ₹79999
+                </del>
+
+            </div>
+
+
+            <div class="buttons">
+
+                <button
+                    class="cart-btn"
+                    onclick="addHomeProductToCart(
+                        201,
+                        'Apple iPhone',
+                        59999,
+                        79999,
+                        'assets/image/iphone.png'
+                    )">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FLASH SALE
+===================================================== -->
+
+<section class="flash-sale">
+
+    <div class="section-title">
+
+        <h2>
+            ⚡ Flash Sale
+        </h2>
+
+        <a href="deals.html">
+            View All
+        </a>
+
+    </div>
+
+
+    <div class="product-grid">
+
+
+        <!-- GAMING MOUSE -->
+
+        <div class="product-card">
+
+            <span class="discount">
+                -50%
+            </span>
+
+            <img
+                src="assets/image/Gamingmouse.png"
+                alt="Gaming Mouse">
+
+            <h3>
+                Gaming Mouse
+            </h3>
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            <div class="price">
+                ₹999
+                <del>₹1999</del>
+            </div>
+
+
+            <div class="buttons">
+
+                <button
+                    class="cart-btn"
+                    onclick="addHomeProductToCart(
+                        301,
+                        'Gaming Mouse',
+                        999,
+                        1999,
+                        'assets/image/Gamingmouse.png'
+                    )">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- SMART WATCH -->
+
+        <div class="product-card">
+
+            <span class="discount">
+                -40%
+            </span>
+
+            <img
+                src="assets/image/smartwatch.png"
+                alt="Smart Watch">
+
+            <h3>
+                Smart Watch
+            </h3>
+
+            <div class="rating">
+                ★★★★☆
+            </div>
+
+            <div class="price">
+                ₹2499
+                <del>₹3999</del>
+            </div>
+
+
+            <div class="buttons">
+
+                <button
+                    class="cart-btn"
+                    onclick="addHomeProductToCart(
+                        302,
+                        'Smart Watch',
+                        2499,
+                        3999,
+                        'assets/image/smartwatch.png'
+                    )">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- WIRELESS EARBUDS -->
+
+        <div class="product-card">
+
+            <span class="discount">
+                -30%
+            </span>
+
+            <img
+                src="assets/image/wirelessearbuds.png"
+                alt="Wireless Earbuds">
+
+            <h3>
+                Wireless Earbuds
+            </h3>
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            <div class="price">
+                ₹1799
+                <del>₹2599</del>
+            </div>
+
+
+            <div class="buttons">
+
+                <button
+                    class="cart-btn"
+                    onclick="addHomeProductToCart(
+                        303,
+                        'Wireless Earbuds',
+                        1799,
+                        2599,
+                        'assets/image/wirelessearbuds.png'
+                    )">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- BLUETOOTH SPEAKER -->
+
+        <div class="product-card">
+
+            <span class="discount">
+                -45%
+            </span>
+
+            <img
+                src="assets/image/blutoothspeaker.png"
+                alt="Bluetooth Speaker">
+
+            <h3>
+                Bluetooth Speaker
+            </h3>
+
+            <div class="rating">
+                ★★★★☆
+            </div>
+
+            <div class="price">
+                ₹1499
+                <del>₹2799</del>
+            </div>
+
+
+            <div class="buttons">
+
+                <button
+                    class="cart-btn"
+                    onclick="addHomeProductToCart(
+                        304,
+                        'Bluetooth Speaker',
+                        1499,
+                        2799,
+                        'assets/image/blutoothspeaker.png'
+                    )">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FEATURED BRANDS
+===================================================== -->
+
+<section class="brands">
+
+    <h2>
+        Top Brands
+    </h2>
+
+
+    <div class="brand-grid">
+
+        <div class="brand-card">
+            <img src="assets/image/apple.png" alt="Apple">
+            <h3>Apple</h3>
+            <p>Premium Devices</p>
+        </div>
+
+
+        <div class="brand-card">
+            <img src="assets/image/samsung.png" alt="Samsung">
+            <h3>Samsung</h3>
+            <p>Galaxy Collection</p>
+        </div>
+
+
+        <div class="brand-card">
+            <img src="assets/image/sony.png" alt="Sony">
+            <h3>Sony</h3>
+            <p>Entertainment</p>
+        </div>
+
+
+        <div class="brand-card">
+            <img src="assets/image/hpleptop&pc.png" alt="HP">
+            <h3>HP</h3>
+            <p>Laptops & PCs</p>
+        </div>
+
+
+        <div class="brand-card">
+            <img src="assets/image/asus.png" alt="ASUS">
+            <h3>ASUS</h3>
+            <p>Gaming Series</p>
+        </div>
+
+
+        <div class="brand-card">
+            <img src="assets/image/boat.png" alt="boAt">
+            <h3>boAt</h3>
+            <p>Audio Products</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     OFFER BANNER
+===================================================== -->
+
+<section class="offer-banner">
+
+    <div class="offer-left">
+
+        <h5>
+            LIMITED TIME OFFER
+        </h5>
+
+        <h1>
+            UP TO 70% OFF
+        </h1>
+
+        <p>
+            Mega Electronics Festival
+        </p>
+
+        <button>
+            Shop Now
+        </button>
+
+    </div>
+
+
+    <div class="offer-right">
+
+        <img
+            src="assets/image/offerpage.png"
+            alt="Offer">
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CUSTOMER REVIEWS
+===================================================== -->
+
+<section class="reviews">
+
+    <h2>
+        What Our Customers Say
+    </h2>
+
+
+    <div class="review-grid">
+
+
+        <div class="review-card">
+
+            <img
+                src="assets/image/user/vikram.png"
+                alt="Rahul">
+
+            <h3>
+                Rahul Sharma
+            </h3>
+
+            ★★★★★
+
+            <p>
+                Amazing quality products.
+                Fast delivery.
+                Highly Recommended.
+            </p>
+
+        </div>
+
+
+        <div class="review-card">
+
+            <img
+                src="assets/image/user/user2.png"
+                alt="Anjali">
+
+            <h3>
+                Anjali Patel
+            </h3>
+
+            ★★★★★
+
+            <p>
+                Very premium shopping experience.
+            </p>
+
+        </div>
+
+
+        <div class="review-card">
+
+            <img
+                src="assets/image/user/ashok.png"
+                alt="Vikas">
+
+            <h3>
+                Vikas Kumar
+            </h3>
+
+            ★★★★☆
+
+            <p>
+                Customer support is excellent.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     WHY CHOOSE US
+===================================================== -->
+
+<section class="why-us">
+
+    <h2 class="section-title">
+        Why Choose NovaCart?
+    </h2>
+
+
+    <div class="why-grid">
+
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-truck-fast"></i>
+
+            <h3>
+                Free Delivery
+            </h3>
+
+            <p>
+                Free delivery on all orders above ₹499.
+            </p>
+
+        </div>
+
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            <h3>
+                Secure Payment
+            </h3>
+
+            <p>
+                100% safe and secure online payment.
+            </p>
+
+        </div>
+
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-rotate-left"></i>
+
+            <h3>
+                Easy Returns
+            </h3>
+
+            <p>
+                7 Days easy replacement and return policy.
+            </p>
+
+        </div>
+
+
+        <div class="why-card">
+
+            <i class="fa-solid fa-headset"></i>
+
+            <h3>
+                24×7 Support
+            </h3>
+
+            <p>
+                Our support team is always ready to help you.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     BEST SELLERS
+===================================================== -->
+
+<section class="products">
+
+    <h2>
+        Best Sellers
+    </h2>
+
+
+    <div class="product-grid">
+
+
+        <!-- GAMING KEYBOARD -->
+
+        <div class="product-card">
+
+            <span class="discount">
+                -20%
+            </span>
+
+            <img
+                src="assets/image/bestseller/gamingkeyboard.png"
+                alt="Gaming Keyboard">
+
+            <h3>
+                Gaming Keyboard
+            </h3>
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            <div class="price">
+                ₹2499
+                <del>₹3199</del>
+            </div>
+
+
+            <div class="buttons">
+
+                <button
+                    class="cart-btn"
+                    onclick="addHomeProductToCart(
+                        401,
+                        'Gaming Keyboard',
+                        2499,
+                        3199,
+                        'assets/image/bestseller/gamingkeyboard.png'
+                    )">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- DSLR -->
+
+        <div class="product-card">
+
+            <span class="discount">
+                -35%
+            </span>
+
+            <img
+                src="assets/image/bestseller/DLSR.png"
+                alt="DSLR Camera">
+
+            <h3>
+                DSLR Camera
+            </h3>
+
+            <div class="rating">
+                ★★★★☆
+            </div>
+
+            <div class="price">
+                ₹48999
+                <del>₹56999</del>
+            </div>
+
+
+            <div class="buttons">
+
+                <button
+                    class="cart-btn"
+                    onclick="addHomeProductToCart(
+                        402,
+                        'DSLR Camera',
+                        48999,
+                        56999,
+                        'assets/image/bestseller/DLSR.png'
+                    )">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- AIRPODS -->
+
+        <div class="product-card">
+
+            <span class="discount">
+                -15%
+            </span>
+
+            <img
+                src="assets/image/bestseller/airbudsapple.png"
+                alt="Apple AirPods">
+
+            <h3>
+                Apple AirPods
+            </h3>
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            <div class="price">
+                ₹13999
+                <del>₹16999</del>
+            </div>
+
+
+            <div class="buttons">
+
+                <button
+                    class="cart-btn"
+                    onclick="addHomeProductToCart(
+                        403,
+                        'Apple AirPods',
+                        13999,
+                        16999,
+                        'assets/image/bestseller/airbudsapple.png'
+                    )">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- SAMSUNG MONITOR -->
+
+        <div class="product-card">
+
+            <span class="discount">
+                -45%
+            </span>
+
+            <img
+                src="assets/image/bestseller/samsung.png"
+                alt="Samsung Monitor">
+
+            <h3>
+                Samsung Monitor
+            </h3>
+
+            <div class="rating">
+                ★★★★★
+            </div>
+
+            <div class="price">
+                ₹11999
+                <del>₹16999</del>
+            </div>
+
+
+            <div class="buttons">
+
+                <button
+                    class="cart-btn"
+                    onclick="addHomeProductToCart(
+                        404,
+                        'Samsung Monitor',
+                        11999,
+                        16999,
+                        'assets/image/bestseller/samsung.png'
+                    )">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Add Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     NEWSLETTER
+===================================================== -->
+
+<section class="newsletter">
+
+    <h2>
+        Subscribe Newsletter
+    </h2>
+
+    <p>
+        Get latest offers and exclusive discounts.
+    </p>
+
+
+    <div class="newsletter-box">
+
+        <input
+            type="email"
+            placeholder="Enter Your Email">
+
+        <button>
+            Subscribe
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     ABOUT PREVIEW
+===================================================== -->
+
+<section class="about-preview">
+
+
+    <div class="about-left">
+
+        <h2>
+            About NovaCart
+        </h2>
+
+
+        <p>
+            NovaCart is your trusted online shopping destination
+            for electronics, fashion, accessories and many more
+            products. We provide premium quality, secure payments
+            and fast delivery across India.
+        </p>
+
+
+        <a href="about.html">
+
+            <button class="about-btn">
+                Read More
+            </button>
+
+        </a>
+
+
+        <div class="about-features">
+
+
+            <div class="feature">
+
+                <i class="fa-solid fa-truck-fast"></i>
+
+                <h3>
+                    Fast Delivery
+                </h3>
+
+                <p>
+                    Quick shipping across India.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <h3>
+                    Secure Payment
+                </h3>
+
+                <p>
+                    100% safe transactions.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <i class="fa-solid fa-award"></i>
+
+                <h3>
+                    Quality Products
+                </h3>
+
+                <p>
+                    Only genuine branded products.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <h3>
+                    24×7 Support
+                </h3>
+
+                <p>
+                    Always here to help you.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="about-right">
+
+        <img
+            src="assets/image/about.png"
+            alt="About NovaCart">
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <div class="footer-container">
+
+
+        <div class="footer-box">
+
+            <h3>
+                NovaCart
+            </h3>
+
+            <p>
+                Premium Shopping Experience.
+            </p>
+
+        </div>
+
+
+        <div class="footer-box">
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="deals.html">Deals</a>
+            <a href="support.html">Contact</a>
+
+        </div>
+
+
+        <div class="footer-box">
+
+            <h3>
+                Customer
+            </h3>
+
+            <a href="cart.html">Orders</a>
+            <a href="wishlist.html">Wishlist</a>
+            <a href="support.html">Support</a>
+
+        </div>
+
+
+        <div class="footer-box">
+
+            <h3>
+                Follow Us
+            </h3>
+
+
+            <a href="https://www.facebook.com/" target="_blank">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+
+
+            <a href="https://www.instagram.com/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+
+            <a href="https://x.com/" target="_blank">
+                <i class="fa-brands fa-x-twitter"></i>
+            </a>
+
+
+            <a href="https://www.youtube.com/" target="_blank">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 NovaCart. All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+
+<!-- =====================================================
+     EXISTING JS
+===================================================== -->
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/search.js"></script>
+<script src="assets/js/slider.js"></script>
+
+
+
+<!-- =====================================================
+     NOVACART HOME PRODUCT SYSTEM
+===================================================== -->
+
+<script>
+
+"use strict";
+
+
+/* =====================================================
+   SAFE NUMBER
+===================================================== */
+
+function safeNumber(value, fallback = 0) {
+
+    if (typeof value === "number" && Number.isFinite(value)) {
+        return value;
+    }
+
+    if (typeof value === "string") {
+
+        const cleaned =
+            value
+                .replace(/[₹,\s]/g, "")
+                .trim();
+
+        const number =
+            Number(cleaned);
+
+        if (Number.isFinite(number)) {
+            return number;
+        }
+    }
+
+    return fallback;
+}
+
+
+
+/* =====================================================
+   GET WISHLIST
+===================================================== */
+
+function getHomeWishlist() {
+
+    try {
+
+        const data =
+            localStorage.getItem(
+                "novacartWishlist"
+            );
+
+        if (!data) {
+            return [];
+        }
+
+        const list =
+            JSON.parse(data);
+
+        if (!Array.isArray(list)) {
+            return [];
+        }
+
+        return list;
+
+    } catch (error) {
+
+        console.error(
+            "Wishlist read error:",
+            error
+        );
+
+        return [];
+
+    }
+
+}
+
+
+
+/* =====================================================
+   SAVE WISHLIST
+===================================================== */
+
+function saveHomeWishlist(list) {
+
+    localStorage.setItem(
+        "novacartWishlist",
+        JSON.stringify(list)
+    );
+
+}
+
+
+
+/* =====================================================
+   GET CART
+===================================================== */
+
+function getHomeCart() {
+
+    try {
+
+        const data =
+            localStorage.getItem("cart");
+
+        if (!data) {
+            return [];
+        }
+
+        const cart =
+            JSON.parse(data);
+
+        if (!Array.isArray(cart)) {
+            return [];
+        }
+
+        return cart;
+
+    } catch (error) {
+
+        console.error(
+            "Cart read error:",
+            error
+        );
+
+        return [];
+
+    }
+
+}
+
+
+
+/* =====================================================
+   SAVE CART
+===================================================== */
+
+function saveHomeCart(cart) {
+
+    localStorage.setItem(
+        "cart",
+        JSON.stringify(cart)
+    );
+
+}
+
+
+
+/* =====================================================
+   ADD HOME PRODUCT TO WISHLIST
+===================================================== */
+
+function addHomeProductToWishlist(
+    id,
+    name,
+    price,
+    oldPrice,
+    image
+) {
+
+    const cleanId =
+        safeNumber(id);
+
+    const cleanPrice =
+        safeNumber(price);
+
+    const cleanOldPrice =
+        safeNumber(oldPrice);
+
+
+    /* IMPORTANT:
+       Never allow invalid price */
+
+    if (
+        !cleanPrice ||
+        cleanPrice <= 0
+    ) {
+
+        alert(
+            "Product price is invalid."
+        );
+
+        return;
+
+    }
+
+
+    let wishlist =
+        getHomeWishlist();
+
+
+    /* CHECK EXISTING */
+
+    const existing =
+        wishlist.find(function(item) {
+
+            return String(item.id) ===
+                   String(cleanId);
+
+        });
+
+
+    if (existing) {
+
+        alert(
+            name +
+            " is already in Wishlist!"
+        );
+
+        return;
+
+    }
+
+
+    /* CREATE CLEAN PRODUCT */
+
+    const product = {
+
+        id:
+            cleanId,
+
+        name:
+            String(name),
+
+        price:
+            cleanPrice,
+
+        oldPrice:
+            cleanOldPrice,
+
+        image:
+            String(image),
+
+        rating:
+            "5.0"
+
+    };
+
+
+    wishlist.push(product);
+
+
+    saveHomeWishlist(
+        wishlist
+    );
+
+
+    updateHomeCounts();
+
+
+    alert(
+        name +
+        " added to Wishlist! ❤️"
+    );
+
+}
+
+
+
+/* =====================================================
+   ADD HOME PRODUCT TO CART
+===================================================== */
+
+function addHomeProductToCart(
+    id,
+    name,
+    price,
+    oldPrice,
+    image
+) {
+
+    const cleanId =
+        safeNumber(id);
+
+    const cleanPrice =
+        safeNumber(price);
+
+    const cleanOldPrice =
+        safeNumber(oldPrice);
+
+
+    if (
+        !cleanPrice ||
+        cleanPrice <= 0
+    ) {
+
+        alert(
+            "Product price is invalid."
+        );
+
+        return;
+
+    }
+
+
+    let cart =
+        getHomeCart();
+
+
+    const existing =
+        cart.find(function(item) {
+
+            return String(item.id) ===
+                   String(cleanId);
+
+        });
+
+
+    if (existing) {
+
+        existing.qty =
+            safeNumber(
+                existing.qty,
+                1
+            ) + 1;
+
+
+        /* Repair old bad data */
+
+        existing.price =
+            cleanPrice;
+
+        existing.oldPrice =
+            cleanOldPrice;
+
+        existing.image =
+            String(image);
+
+    }
+
+    else {
+
+        cart.push({
+
+            id:
+                cleanId,
+
+            name:
+                String(name),
+
+            price:
+                cleanPrice,
+
+            oldPrice:
+                cleanOldPrice,
+
+            image:
+                String(image),
+
+            rating:
+                "5.0",
+
+            qty:
+                1
+
+        });
+
+    }
+
+
+    saveHomeCart(
+        cart
+    );
+
+
+    updateHomeCounts();
+
+
+    /*
+       Cart page open karna hai
+    */
+
+    window.location.href =
+        "cart.html";
+
+}
+
+
+
+/* =====================================================
+   UPDATE HOME COUNTS
+===================================================== */
+
+function updateHomeCounts() {
+
+    const cart =
+        getHomeCart();
+
+    const wishlist =
+        getHomeWishlist();
+
+
+    const cartCount =
+        document.getElementById(
+            "cartCount"
+        );
+
+    const wishCount =
+        document.getElementById(
+            "wishCount"
+        );
+
+
+    /* CART */
+
+    if (cartCount) {
+
+        let total =
+            0;
+
+
+        cart.forEach(function(item) {
+
+            const qty =
+                safeNumber(
+                    item.qty,
+                    safeNumber(
+                        item.quantity,
+                        1
+                    )
+                );
+
+
+            total +=
+                qty > 0
+                ? qty
+                : 1;
+
+        });
+
+
+        cartCount.innerText =
+            total;
+
+    }
+
+
+    /* WISHLIST */
+
+    if (wishCount) {
+
+        wishCount.innerText =
+            wishlist.length;
+
+    }
+
+}
+
+
+
+/* =====================================================
+   REPAIR OLD WISHLIST DATA
+   This prevents old NaN products from breaking the page.
+===================================================== */
+
+function repairHomeWishlist() {
+
+    let wishlist =
+        getHomeWishlist();
+
+
+    let changed =
+        false;
+
+
+    wishlist =
+        wishlist
+        .filter(function(item) {
+
+            if (!item) {
+                changed = true;
+                return false;
+            }
+
+
+            const price =
+                safeNumber(
+                    item.price
+                );
+
+
+            /*
+              Agar purana item price missing hai,
+              usko automatically delete nahi karenge.
+              Bas valid numeric price available ho
+              to repair karenge.
+            */
+
+            if (
+                Number.isFinite(price) &&
+                price > 0
+            ) {
+
+                if (
+                    item.price !== price
+                ) {
+
+                    item.price =
+                        price;
+
+                    changed =
+                        true;
+
+                }
+
+            }
+
+
+            const oldPrice =
+                safeNumber(
+                    item.oldPrice
+                );
+
+
+            if (
+                item.oldPrice !==
+                oldPrice
+            ) {
+
+                item.oldPrice =
+                    oldPrice;
+
+                changed =
+                    true;
+
+            }
+
+
+            return true;
+
+        });
+
+
+    if (changed) {
+
+        saveHomeWishlist(
+            wishlist
+        );
+
+    }
+
+}
+
+
+
+/* =====================================================
+   START
+===================================================== */
+
+repairHomeWishlist();
+
+updateHomeCounts();
+
+</script>
+
+
+</body>
+
+</html>

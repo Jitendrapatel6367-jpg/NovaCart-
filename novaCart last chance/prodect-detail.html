@@ -1,0 +1,1664 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NovaCart - Product Details</title>
+
+<link rel="stylesheet" href="assets/css/style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+
+<style>
+
+/* =====================================================
+   PRODUCT PAGE
+===================================================== */
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    background:#f5f6f8;
+    color:#222;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.top-header{
+
+    background:#fff;
+
+    padding:18px 7%;
+
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+
+}
+
+.logo h2{
+
+    margin:0;
+
+}
+
+.logo a{
+
+    text-decoration:none;
+
+    color:#0066ff;
+
+}
+
+
+/* =====================================================
+   PRODUCT TITLE
+===================================================== */
+
+.product-title{
+
+    padding:35px 8% 10px;
+
+}
+
+.product-title h2{
+
+    margin:0;
+
+    font-size:30px;
+
+}
+
+
+/* =====================================================
+   PRODUCT DETAILS
+===================================================== */
+
+.product-details{
+
+    display:flex;
+
+    gap:60px;
+
+    padding:50px 8%;
+
+    background:#f8f9fa;
+
+    margin-bottom:20px;
+
+}
+
+
+/* =====================================================
+   GALLERY
+===================================================== */
+
+.product-gallery{
+
+    width:50%;
+
+    text-align:center;
+
+}
+
+.main-image{
+
+    width:100%;
+
+    max-width:500px;
+
+    height:450px;
+
+    object-fit:contain;
+
+    background:#fff;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.12);
+
+}
+
+
+.thumbnail{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    margin-top:20px;
+
+    flex-wrap:wrap;
+
+}
+
+
+.thumbnail img{
+
+    width:85px;
+
+    height:85px;
+
+    object-fit:contain;
+
+    background:#fff;
+
+    padding:8px;
+
+    border:2px solid #ddd;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+.thumbnail img:hover{
+
+    border-color:#0066ff;
+
+    transform:scale(1.05);
+
+}
+
+
+/* =====================================================
+   PRODUCT INFO
+===================================================== */
+
+.product-info{
+
+    width:50%;
+
+    padding-top:15px;
+
+}
+
+
+.product-info h1{
+
+    font-size:38px;
+
+    color:#222;
+
+    margin-bottom:15px;
+
+}
+
+
+.rating{
+
+    color:#ff9800;
+
+    font-size:21px;
+
+    margin-bottom:20px;
+
+}
+
+
+.product-info h2{
+
+    font-size:35px;
+
+    color:#0066ff;
+
+    margin-bottom:20px;
+
+}
+
+
+.product-info h2 del{
+
+    color:#888;
+
+    font-size:21px;
+
+    margin-left:12px;
+
+}
+
+
+.product-info p{
+
+    font-size:17px;
+
+    color:#555;
+
+    line-height:30px;
+
+    margin-bottom:25px;
+
+}
+
+
+/* =====================================================
+   OFFER
+===================================================== */
+
+.offer-box{
+
+    background:#e8f5e9;
+
+    color:#198754;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    margin-bottom:25px;
+
+    font-weight:600;
+
+}
+
+
+/* =====================================================
+   QUANTITY
+===================================================== */
+
+.qty-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin-bottom:25px;
+
+}
+
+
+.qty-box button{
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    background:#0066ff;
+
+    color:white;
+
+    font-size:22px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+
+.qty-box input{
+
+    width:70px;
+
+    height:45px;
+
+    text-align:center;
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+    font-size:18px;
+
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+.product-buttons{
+
+    display:flex;
+
+    gap:12px;
+
+    flex-wrap:wrap;
+
+}
+
+
+.cart-btn,
+.buy-btn,
+.wish-btn{
+
+    border:none;
+
+    padding:15px 25px;
+
+    border-radius:10px;
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+.cart-btn{
+
+    background:#0066ff;
+
+}
+
+
+.cart-btn:hover{
+
+    background:#004fd1;
+
+}
+
+
+.buy-btn{
+
+    background:#198754;
+
+}
+
+
+.buy-btn:hover{
+
+    background:#146c43;
+
+}
+
+
+.wish-btn{
+
+    background:#dc3545;
+
+}
+
+
+.wish-btn:hover{
+
+    background:#b02a37;
+
+}
+
+
+/* =====================================================
+   SPECIFICATIONS
+===================================================== */
+
+.specification{
+
+    padding:50px 8%;
+
+    background:#fff;
+
+    margin-bottom:20px;
+
+}
+
+
+.specification h2{
+
+    font-size:30px;
+
+    margin-bottom:25px;
+
+}
+
+
+.specification ul{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+
+.specification li{
+
+    padding:14px 0;
+
+    border-bottom:1px solid #eee;
+
+    font-size:17px;
+
+}
+
+
+/* =====================================================
+   REVIEWS
+===================================================== */
+
+.reviews{
+
+    padding:50px 8%;
+
+    background:#f8f9fa;
+
+    margin-bottom:30px;
+
+}
+
+
+.reviews h2{
+
+    font-size:30px;
+
+    margin-bottom:25px;
+
+}
+
+
+.review{
+
+    background:#fff;
+
+    padding:20px;
+
+    margin-bottom:15px;
+
+    border-radius:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.06);
+
+}
+
+
+.review p{
+
+    margin-top:10px;
+
+    color:#555;
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:900px){
+
+    .product-details{
+
+        flex-direction:column;
+
+        padding:40px 5%;
+
+        gap:30px;
+
+    }
+
+
+    .product-gallery,
+    .product-info{
+
+        width:100%;
+
+    }
+
+
+    .main-image{
+
+        height:380px;
+
+    }
+
+}
+
+
+@media(max-width:600px){
+
+    .main-image{
+
+        height:300px;
+
+    }
+
+
+    .product-info h1{
+
+        font-size:28px;
+
+    }
+
+
+    .product-info h2{
+
+        font-size:28px;
+
+    }
+
+
+    .product-buttons{
+
+        flex-direction:column;
+
+    }
+
+
+    .cart-btn,
+    .buy-btn,
+    .wish-btn{
+
+        width:100%;
+
+    }
+
+
+    .thumbnail img{
+
+        width:70px;
+
+        height:70px;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header class="top-header">
+
+    <div class="logo">
+
+        <a href="index.html">
+
+            <h2>NovaCart</h2>
+
+        </a>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     1. SAMSUNG S24 ULTRA
+===================================================== -->
+
+<div class="product-title">
+
+    <h2>Samsung Galaxy S24 Ultra</h2>
+
+</div>
+
+
+<section class="product-details">
+
+
+    <div class="product-gallery">
+
+
+        <img
+        id="s24MainImage"
+        src="assets/image/s24ultra.png"
+        class="main-image"
+        alt="Samsung Galaxy S24 Ultra">
+
+
+        <div class="thumbnail">
+
+
+            <img
+            src="assets/image/s24ultra.png"
+            onclick="changeImage('s24MainImage',this.src)">
+
+
+            <img
+            src="assets/image/s24ultra2.png"
+            onclick="changeImage('s24MainImage',this.src)">
+
+
+            <img
+            src="assets/image/s24ultra3.png"
+            onclick="changeImage('s24MainImage',this.src)">
+
+
+            <img
+            src="assets/image/s24ultra4.png"
+            onclick="changeImage('s24MainImage',this.src)">
+
+
+        </div>
+
+    </div>
+
+
+    <div class="product-info">
+
+
+        <h1>
+            Samsung Galaxy S24 Ultra
+        </h1>
+
+
+        <div class="rating">
+            ★★★★★ (4.8)
+        </div>
+
+
+        <h2>
+            ₹1,09,999
+            <del>₹1,29,999</del>
+        </h2>
+
+
+        <p>
+            Samsung Galaxy S24 Ultra with premium design,
+            powerful performance, advanced camera system
+            and long-lasting battery.
+        </p>
+
+
+        <div class="offer-box">
+            🔥 Limited Time Offer - Save ₹20,000
+        </div>
+
+
+        <div class="qty-box">
+
+            <button onclick="minusQty('s24Qty')">
+                −
+            </button>
+
+            <input
+            type="text"
+            id="s24Qty"
+            value="1"
+            readonly>
+
+            <button onclick="plusQty('s24Qty')">
+                +
+            </button>
+
+        </div>
+
+
+        <div class="product-buttons">
+
+
+            <button
+            class="cart-btn"
+            onclick="addProductToCart(1,'Samsung Galaxy S24 Ultra',109999,'assets/image/s24ultra.png','s24Qty')">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Add To Cart
+
+            </button>
+
+
+            <button
+            class="buy-btn"
+            onclick="buyProduct(1,'Samsung Galaxy S24 Ultra',109999,'assets/image/s24ultra.png','s24Qty')">
+
+                <i class="fa-solid fa-bolt"></i>
+
+                Buy Now
+
+            </button>
+
+
+            <button
+            class="wish-btn"
+            onclick="addWishlist(1,'Samsung Galaxy S24 Ultra',109999,'assets/image/s24ultra.png')">
+
+                <i class="fa-solid fa-heart"></i>
+
+                Wishlist
+
+            </button>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="specification">
+
+    <h2>
+        Samsung S24 Ultra Specifications
+    </h2>
+
+    <ul>
+
+        <li>
+            <strong>Display:</strong>
+            6.8 inch
+        </li>
+
+        <li>
+            <strong>RAM:</strong>
+            12 GB
+        </li>
+
+        <li>
+            <strong>Storage:</strong>
+            256 GB
+        </li>
+
+        <li>
+            <strong>Camera:</strong>
+            200 MP Main Camera
+        </li>
+
+        <li>
+            <strong>Battery:</strong>
+            5000 mAh
+        </li>
+
+        <li>
+            <strong>Charging:</strong>
+            Fast Charging
+        </li>
+
+        <li>
+            <strong>Warranty:</strong>
+            1 Year
+        </li>
+
+    </ul>
+
+</section>
+
+
+
+<!-- =====================================================
+     2. HP LAPTOP
+===================================================== -->
+
+<div class="product-title">
+
+    <h2>HP Laptop 15s</h2>
+
+</div>
+
+
+<section class="product-details">
+
+
+    <div class="product-gallery">
+
+
+        <img
+        id="hpMainImage"
+        src="assets/image/hp-laptop.png"
+        class="main-image"
+        alt="HP Laptop">
+
+
+        <div class="thumbnail">
+
+
+            <img
+            src="assets/image/hp-laptop.png"
+            onclick="changeImage('hpMainImage',this.src)">
+
+
+            <img
+            src="assets/image/hp-laptop2.png"
+            onclick="changeImage('hpMainImage',this.src)">
+
+
+            <img
+            src="assets/image/hp-laptop3.png"
+            onclick="changeImage('hpMainImage',this.src)">
+
+
+            <img
+            src="assets/image/hp-laptop4.png"
+            onclick="changeImage('hpMainImage',this.src)">
+
+
+        </div>
+
+    </div>
+
+
+    <div class="product-info">
+
+
+        <h1>
+            HP Laptop 15s
+        </h1>
+
+
+        <div class="rating">
+            ★★★★★ (4.7)
+        </div>
+
+
+        <h2>
+            ₹54,999
+            <del>₹64,999</del>
+        </h2>
+
+
+        <p>
+            HP Laptop with fast performance, Full HD
+            display, SSD storage and a design suitable
+            for study, office work and entertainment.
+        </p>
+
+
+        <div class="offer-box">
+            🔥 Limited Time Offer - Save ₹10,000
+        </div>
+
+
+        <div class="qty-box">
+
+            <button onclick="minusQty('hpQty')">
+                −
+            </button>
+
+            <input
+            type="text"
+            id="hpQty"
+            value="1"
+            readonly>
+
+            <button onclick="plusQty('hpQty')">
+                +
+            </button>
+
+        </div>
+
+
+        <div class="product-buttons">
+
+
+            <button
+            class="cart-btn"
+            onclick="addProductToCart(2,'HP Laptop 15s',54999,'assets/image/hp-laptop.png','hpQty')">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Add To Cart
+
+            </button>
+
+
+            <button
+            class="buy-btn"
+            onclick="buyProduct(2,'HP Laptop 15s',54999,'assets/image/hp-laptop.png','hpQty')">
+
+                <i class="fa-solid fa-bolt"></i>
+
+                Buy Now
+
+            </button>
+
+
+            <button
+            class="wish-btn"
+            onclick="addWishlist(2,'HP Laptop 15s',54999,'assets/image/hp-laptop.png')">
+
+                <i class="fa-solid fa-heart"></i>
+
+                Wishlist
+
+            </button>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="specification">
+
+    <h2>
+        HP Laptop Specifications
+    </h2>
+
+    <ul>
+
+        <li>
+            <strong>Processor:</strong>
+            Intel Core / AMD Ryzen
+        </li>
+
+        <li>
+            <strong>RAM:</strong>
+            8 GB / 16 GB
+        </li>
+
+        <li>
+            <strong>Storage:</strong>
+            512 GB SSD
+        </li>
+
+        <li>
+            <strong>Display:</strong>
+            15.6 inch Full HD
+        </li>
+
+        <li>
+            <strong>Graphics:</strong>
+            Integrated Graphics
+        </li>
+
+        <li>
+            <strong>Operating System:</strong>
+            Windows 11
+        </li>
+
+        <li>
+            <strong>Warranty:</strong>
+            1 Year
+        </li>
+
+    </ul>
+
+</section>
+
+
+
+<!-- =====================================================
+     3. SMART WATCH
+===================================================== -->
+
+<div class="product-title">
+
+    <h2>NovaCart Smart Watch</h2>
+
+</div>
+
+
+<section class="product-details">
+
+
+    <div class="product-gallery">
+
+
+        <img
+        id="watchMainImage"
+        src="assets/image/smartwatch.png"
+        class="main-image"
+        alt="Smart Watch">
+
+
+        <div class="thumbnail">
+
+
+            <img
+            src="assets/image/smart.png"
+            onclick="changeImage('watchMainImage',this.src)">
+
+
+            <img
+            src="assets/image/smart2.png"
+            onclick="changeImage('watchMainImage',this.src)">
+
+
+            <img
+            src="assets/image/smart3.png"
+            onclick="changeImage('watchMainImage',this.src)">
+
+
+            <img
+            src="assets/image/smart4.png"
+            onclick="changeImage('watchMainImage',this.src)">
+
+
+        </div>
+
+    </div>
+
+
+    <div class="product-info">
+
+
+        <h1>
+            NovaCart Smart Watch
+        </h1>
+
+
+        <div class="rating">
+            ★★★★★ (4.6)
+        </div>
+
+
+        <h2>
+            ₹2,999
+            <del>₹4,999</del>
+        </h2>
+
+
+        <p>
+            Stylish smart watch with fitness tracking,
+            notifications, activity monitoring and
+            long battery life.
+        </p>
+
+
+        <div class="offer-box">
+            🔥 Limited Time Offer - Save ₹2,000
+        </div>
+
+
+        <div class="qty-box">
+
+            <button onclick="minusQty('watchQty')">
+                −
+            </button>
+
+            <input
+            type="text"
+            id="watchQty"
+            value="1"
+            readonly>
+
+            <button onclick="plusQty('watchQty')">
+                +
+            </button>
+
+        </div>
+
+
+        <div class="product-buttons">
+
+
+            <button
+            class="cart-btn"
+            onclick="addProductToCart(3,'NovaCart Smart Watch',2999,'assets/image/smartwatch.png','watchQty')">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Add To Cart
+
+            </button>
+
+
+            <button
+            class="buy-btn"
+            onclick="buyProduct(3,'NovaCart Smart Watch',2999,'assets/image/smartwatch.png','watchQty')">
+
+                <i class="fa-solid fa-bolt"></i>
+
+                Buy Now
+
+            </button>
+
+
+            <button
+            class="wish-btn"
+            onclick="addWishlist(3,'NovaCart Smart Watch',2999,'assets/image/smartwatch.png')">
+
+                <i class="fa-solid fa-heart"></i>
+
+                Wishlist
+
+            </button>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="specification">
+
+    <h2>
+        Smart Watch Specifications
+    </h2>
+
+    <ul>
+
+        <li>
+            <strong>Display:</strong>
+            HD Touch Display
+        </li>
+
+        <li>
+            <strong>Bluetooth:</strong>
+            Bluetooth 5.0
+        </li>
+
+        <li>
+            <strong>Features:</strong>
+            Fitness Tracking
+        </li>
+
+        <li>
+            <strong>Notifications:</strong>
+            Calls & Messages
+        </li>
+
+        <li>
+            <strong>Battery:</strong>
+            Long Battery Backup
+        </li>
+
+        <li>
+            <strong>Water Resistance:</strong>
+            Yes
+        </li>
+
+        <li>
+            <strong>Warranty:</strong>
+            1 Year
+        </li>
+
+    </ul>
+
+</section>
+
+
+
+<!-- =====================================================
+     4. HOME THEATER
+===================================================== -->
+
+<div class="product-title">
+
+    <h2>NovaCart Home Theater</h2>
+
+</div>
+
+
+<section class="product-details">
+
+
+    <div class="product-gallery">
+
+
+        <img
+        id="theaterMainImage"
+        src="assets/image/hometheater.png"
+        class="main-image"
+        alt="Home Theater">
+
+
+        <div class="thumbnail">
+
+
+            <img
+            src="assets/image/hometheater.png"
+            onclick="changeImage('theaterMainImage',this.src)">
+
+
+            <img
+            src="assets/image/hometheater2.png"
+            onclick="changeImage('theaterMainImage',this.src)">
+
+
+            <img
+            src="assets/image/hometheater3.png"
+            onclick="changeImage('theaterMainImage',this.src)">
+
+
+            <img
+            src="assets/image/hometheater4.png"
+            onclick="changeImage('theaterMainImage',this.src)">
+
+
+        </div>
+
+    </div>
+
+
+    <div class="product-info">
+
+
+        <h1>
+            NovaCart 5.1 Home Theater
+        </h1>
+
+
+        <div class="rating">
+            ★★★★★ (4.5)
+        </div>
+
+
+        <h2>
+            ₹8,999
+            <del>₹12,999</del>
+        </h2>
+
+
+        <p>
+            Powerful 5.1 channel home theater system
+            designed for movies, music and entertainment
+            with immersive surround sound.
+        </p>
+
+
+        <div class="offer-box">
+            🔥 Limited Time Offer - Save ₹4,000
+        </div>
+
+
+        <div class="qty-box">
+
+            <button onclick="minusQty('theaterQty')">
+                −
+            </button>
+
+            <input
+            type="text"
+            id="theaterQty"
+            value="1"
+            readonly>
+
+            <button onclick="plusQty('theaterQty')">
+                +
+            </button>
+
+        </div>
+
+
+        <div class="product-buttons">
+
+
+            <button
+            class="cart-btn"
+            onclick="addProductToCart(4,'NovaCart 5.1 Home Theater',8999,'assets/image/hometheater.png','theaterQty')">
+
+                <i class="fa-solid fa-cart-shopping"></i>
+
+                Add To Cart
+
+            </button>
+
+
+            <button
+            class="buy-btn"
+            onclick="buyProduct(4,'NovaCart 5.1 Home Theater',8999,'assets/image/hometheater.png','theaterQty')">
+
+                <i class="fa-solid fa-bolt"></i>
+
+                Buy Now
+
+            </button>
+
+
+            <button
+            class="wish-btn"
+            onclick="addWishlist(4,'NovaCart 5.1 Home Theater',8999,'assets/image/hometheater.png')">
+
+                <i class="fa-solid fa-heart"></i>
+
+                Wishlist
+
+            </button>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="specification">
+
+    <h2>
+        Home Theater Specifications
+    </h2>
+
+    <ul>
+
+        <li>
+            <strong>Channel:</strong>
+            5.1 Surround Sound
+        </li>
+
+        <li>
+            <strong>Connectivity:</strong>
+            Bluetooth
+        </li>
+
+        <li>
+            <strong>USB:</strong>
+            Supported
+        </li>
+
+        <li>
+            <strong>Audio:</strong>
+            Surround Sound
+        </li>
+
+        <li>
+            <strong>Remote:</strong>
+            Included
+        </li>
+
+        <li>
+            <strong>Usage:</strong>
+            Movies, Music & TV
+        </li>
+
+        <li>
+            <strong>Warranty:</strong>
+            1 Year
+        </li>
+
+    </ul>
+
+</section>
+
+
+
+<!-- =====================================================
+     CUSTOMER REVIEWS
+===================================================== -->
+
+<section class="reviews">
+
+    <h2>
+        Customer Reviews
+    </h2>
+
+
+    <div class="review">
+
+        ⭐⭐⭐⭐⭐
+
+        <p>
+            Excellent product quality and very good performance.
+        </p>
+
+    </div>
+
+
+    <div class="review">
+
+        ⭐⭐⭐⭐⭐
+
+        <p>
+            Product looks premium and delivery was fast.
+        </p>
+
+    </div>
+
+
+    <div class="review">
+
+        ⭐⭐⭐⭐☆
+
+        <p>
+            Good value for money.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+
+/* =====================================================
+   CHANGE IMAGE
+===================================================== */
+
+function changeImage(imageId,imageSrc){
+
+    document.getElementById(imageId).src =
+    imageSrc;
+
+}
+
+
+/* =====================================================
+   PLUS QUANTITY
+===================================================== */
+
+function plusQty(inputId){
+
+    let input =
+    document.getElementById(inputId);
+
+    let value =
+    parseInt(input.value);
+
+    input.value =
+    value + 1;
+
+}
+
+
+/* =====================================================
+   MINUS QUANTITY
+===================================================== */
+
+function minusQty(inputId){
+
+    let input =
+    document.getElementById(inputId);
+
+    let value =
+    parseInt(input.value);
+
+    if(value > 1){
+
+        input.value =
+        value - 1;
+
+    }
+
+}
+
+
+/* =====================================================
+   ADD PRODUCT TO CART
+===================================================== */
+
+function addProductToCart(
+    id,
+    name,
+    price,
+    image,
+    quantityId
+){
+
+    let quantity =
+    parseInt(
+        document.getElementById(quantityId).value
+    );
+
+
+    let cart =
+    JSON.parse(
+        localStorage.getItem("cart")
+    ) || [];
+
+
+    let product = {
+
+        id:id,
+
+        name:name,
+
+        price:price,
+
+        image:image,
+
+        quantity:quantity
+
+    };
+
+
+    let existing =
+    cart.find(
+        item => item.id === id
+    );
+
+
+    if(existing){
+
+        existing.quantity += quantity;
+
+    }
+
+    else{
+
+        cart.push(product);
+
+    }
+
+
+    localStorage.setItem(
+        "cart",
+        JSON.stringify(cart)
+    );
+
+
+    alert(
+        name + " added to cart!"
+    );
+
+}
+
+
+/* =====================================================
+   BUY NOW
+===================================================== */
+
+function buyProduct(
+    id,
+    name,
+    price,
+    image,
+    quantityId
+){
+
+    addProductToCart(
+        id,
+        name,
+        price,
+        image,
+        quantityId
+    );
+
+
+    setTimeout(function(){
+
+        window.location.href =
+        "checkout.html";
+
+    },300);
+
+}
+
+
+/* =====================================================
+   ADD WISHLIST
+===================================================== */
+
+function addWishlist(
+    id,
+    name,
+    price,
+    image
+){
+
+    let wishlist =
+    JSON.parse(
+        localStorage.getItem("wishlist")
+    ) || [];
+
+
+    let exists =
+    wishlist.some(
+        item => item.id === id
+    );
+
+
+    if(exists){
+
+        alert(
+            name + " is already in Wishlist ❤️"
+        );
+
+        return;
+
+    }
+
+
+    let product = {
+
+        id:id,
+
+        name:name,
+
+        price:price,
+
+        image:image
+
+    };
+
+
+    wishlist.push(product);
+
+
+    localStorage.setItem(
+        "wishlist",
+        JSON.stringify(wishlist)
+    );
+
+
+    alert(
+        name + " added to Wishlist ❤️"
+    );
+
+}
+
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,420 @@
+/* ===========================
+   NOVACART ANIMATIONS.CSS
+=========================== */
+
+/* Fade In */
+@keyframes fadeIn{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+
+/* Slide Up */
+@keyframes slideUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Slide Left */
+@keyframes slideLeft{
+    from{
+        opacity:0;
+        transform:translateX(60px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+/* Slide Right */
+@keyframes slideRight{
+    from{
+        opacity:0;
+        transform:translateX(-60px);
+    }
+    to{
+        opacity:1;
+        transform:translateX(0);
+    }
+}
+
+/* Zoom */
+@keyframes zoomIn{
+    from{
+        opacity:0;
+        transform:scale(.8);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+/* Floating */
+@keyframes floating{
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/* Pulse */
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.08);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+/* Rotate */
+
+@keyframes rotate{
+
+from{
+
+transform:rotate(0deg);
+
+}
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+/* Shine */
+
+@keyframes shine{
+
+0%{
+
+left:-100%;
+
+}
+
+100%{
+
+left:120%;
+
+}
+
+}
+
+/* Toast */
+
+@keyframes toast{
+
+from{
+
+opacity:0;
+
+transform:translateX(120px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+/* =======================
+COMMON CLASSES
+======================= */
+
+.fade{
+
+animation:fadeIn .8s ease;
+
+}
+
+.slide-up{
+
+animation:slideUp .8s ease;
+
+}
+
+.slide-left{
+
+animation:slideLeft .8s ease;
+
+}
+
+.slide-right{
+
+animation:slideRight .8s ease;
+
+}
+
+.zoom{
+
+animation:zoomIn .7s ease;
+
+}
+
+.float{
+
+animation:floating 3s infinite ease-in-out;
+
+}
+
+.pulse{
+
+animation:pulse 1.5s infinite;
+
+}
+
+/* =======================
+BUTTON
+======================= */
+
+button{
+
+transition:.3s;
+
+}
+
+button:hover{
+
+transform:translateY(-4px);
+
+box-shadow:0 12px 25px rgba(0,0,0,.15);
+
+}
+
+/* =======================
+PRODUCT
+======================= */
+
+.product-card{
+
+transition:.35s;
+
+overflow:hidden;
+
+position:relative;
+
+}
+
+.product-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 20px 40px rgba(0,0,0,.18);
+
+}
+
+.product-card img{
+
+transition:.5s;
+
+}
+
+.product-card:hover img{
+
+transform:scale(1.08);
+
+}
+
+/* Shine Effect */
+
+.product-card::before{
+
+content:"";
+
+position:absolute;
+
+left:-120%;
+
+top:0;
+
+width:60px;
+
+height:100%;
+
+background:rgba(255,255,255,.3);
+
+transform:skewX(-25deg);
+
+}
+
+.product-card:hover::before{
+
+animation:shine .8s linear;
+
+}
+
+/* =======================
+CATEGORY
+======================= */
+
+.category-card{
+
+transition:.3s;
+
+}
+
+.category-card:hover{
+
+transform:translateY(-8px);
+
+}
+
+/* =======================
+HEADER
+======================= */
+
+.top-header{
+
+animation:slideDown .5s;
+
+}
+
+@keyframes slideDown{
+
+from{
+
+transform:translateY(-100%);
+
+}
+
+to{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* =======================
+ICONS
+======================= */
+
+.icon-box{
+
+transition:.3s;
+
+}
+
+.icon-box:hover{
+
+transform:scale(1.15);
+
+}
+
+/* =======================
+LOGO
+======================= */
+
+.logo h2{
+
+transition:.3s;
+
+}
+
+.logo:hover h2{
+
+letter-spacing:2px;
+
+}
+
+/* =======================
+TOAST
+======================= */
+
+.toast{
+
+position:fixed;
+
+right:25px;
+
+top:100px;
+
+background:#111827;
+
+color:#fff;
+
+padding:15px 22px;
+
+border-radius:10px;
+
+font-weight:600;
+
+animation:toast .4s;
+
+z-index:99999;
+
+}
+
+/* =======================
+HERO IMAGE
+======================= */
+
+.hero img{
+
+animation:floating 5s infinite;
+
+}
+
+/* =======================
+SCROLL
+======================= */
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+/* =======================
+LOADING
+======================= */
+
+.loader{
+
+width:60px;
+
+height:60px;
+
+border:6px solid #ddd;
+
+border-top:6px solid #0d6efd;
+
+border-radius:50%;
+
+animation:rotate 1s linear infinite;
+
+}

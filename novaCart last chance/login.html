@@ -1,0 +1,981 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NovaCart - Login</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+<style>
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#0066ff,#00b4ff);
+
+    padding:20px;
+
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container{
+
+    width:950px;
+
+    min-height:600px;
+
+    background:#fff;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.2);
+
+}
+
+/* =========================
+   LEFT SIDE
+========================= */
+
+.left{
+
+    background:linear-gradient(135deg,#0f172a,#0066ff);
+
+    color:#fff;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:50px;
+
+    text-align:center;
+
+}
+
+.left h1{
+
+    font-size:48px;
+
+    margin-bottom:20px;
+
+    font-weight:700;
+
+}
+
+.left p{
+
+    line-height:30px;
+
+    opacity:.9;
+
+    font-size:16px;
+
+}
+
+/* =========================
+   RIGHT SIDE
+========================= */
+
+.right{
+
+    padding:55px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+}
+
+.right h2{
+
+    font-size:38px;
+
+    margin-bottom:30px;
+
+    color:#111827;
+
+}
+
+/* =========================
+   INPUT
+========================= */
+
+.input-box{
+
+    margin-bottom:20px;
+
+}
+
+.input-box label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:#333;
+
+}
+
+.input-box input{
+
+    width:100%;
+
+    height:52px;
+
+    padding:0 16px;
+
+    border:2px solid #ddd;
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+.input-box input:focus{
+
+    border-color:#0066ff;
+
+    outline:none;
+
+    box-shadow:0 0 0 3px rgba(0,102,255,.1);
+
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.main-btn{
+
+    width:100%;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(45deg,#0066ff,#00b4ff);
+
+    color:#fff;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.main-btn:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 8px 20px rgba(0,102,255,.3);
+
+}
+
+/* =========================
+   EXTRA
+========================= */
+
+.extra{
+
+    margin-top:18px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    font-size:14px;
+
+}
+
+.extra a{
+
+    text-decoration:none;
+
+    color:#0066ff;
+
+    font-weight:600;
+
+}
+
+/* =========================
+   REGISTER LINK
+========================= */
+
+.register{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    color:#555;
+
+    font-size:14px;
+
+}
+
+.register a{
+
+    text-decoration:none;
+
+    color:#0066ff;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+}
+
+/* =========================
+   ERROR / SUCCESS
+========================= */
+
+.error{
+
+    color:#dc3545;
+
+    background:#fff0f1;
+
+    padding:10px;
+
+    border-radius:8px;
+
+    margin-top:15px;
+
+    display:none;
+
+    font-size:14px;
+
+    text-align:center;
+
+}
+
+.success{
+
+    color:#198754;
+
+    background:#eaf8f0;
+
+    padding:10px;
+
+    border-radius:8px;
+
+    margin-top:15px;
+
+    display:none;
+
+    font-size:14px;
+
+    text-align:center;
+
+}
+
+/* =========================
+   REGISTER FORM
+========================= */
+
+#registerSection{
+
+    display:none;
+
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:900px){
+
+    .container{
+
+        grid-template-columns:1fr;
+
+        width:95%;
+
+        min-height:auto;
+
+    }
+
+    .left{
+
+        display:none;
+
+    }
+
+    .right{
+
+        padding:35px 25px;
+
+    }
+
+    .right h2{
+
+        font-size:32px;
+
+    }
+
+}
+
+@media(max-width:500px){
+
+    body{
+
+        padding:10px;
+
+    }
+
+    .container{
+
+        width:100%;
+
+        border-radius:18px;
+
+    }
+
+    .right{
+
+        padding:30px 20px;
+
+    }
+
+    .extra{
+
+        flex-direction:column;
+
+        gap:10px;
+
+        text-align:center;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<!-- =========================
+     LEFT SIDE
+========================= -->
+
+<div class="left">
+
+    <h1>NovaCart</h1>
+
+    <p id="leftText">
+
+        Welcome Back<br>
+
+        Login to Continue Shopping
+
+    </p>
+
+</div>
+
+
+<!-- =========================
+     RIGHT SIDE
+========================= -->
+
+<div class="right">
+
+
+<!-- =========================
+     LOGIN SECTION
+========================= -->
+
+<div id="loginSection">
+
+    <h2>Login</h2>
+
+
+    <form id="loginForm">
+
+
+        <div class="input-box">
+
+            <label>Email</label>
+
+            <input
+            type="email"
+            id="email"
+            placeholder="Enter Email"
+            required>
+
+        </div>
+
+
+        <div class="input-box">
+
+            <label>Password</label>
+
+            <input
+            type="password"
+            id="password"
+            placeholder="Enter Password"
+            required>
+
+        </div>
+
+
+        <button
+        type="submit"
+        class="main-btn">
+
+            Login
+
+        </button>
+
+
+        <div
+        class="error"
+        id="loginError">
+
+            Invalid Email or Password
+
+        </div>
+
+
+        <div
+        class="success"
+        id="loginSuccess">
+
+            Login Successful
+
+        </div>
+
+
+    </form>
+
+
+    <div class="extra">
+
+        <a href="#" onclick="forgotPassword()">
+
+            Forgot Password?
+
+        </a>
+
+        <a href="#">
+
+            Help
+
+        </a>
+
+    </div>
+
+
+    <div class="register">
+
+        Don't have an account?
+
+        <a
+        href="#"
+        onclick="showRegister()">
+
+            Create Account
+
+        </a>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     REGISTER SECTION
+========================= -->
+
+<div id="registerSection">
+
+    <h2>Create Account</h2>
+
+
+    <form id="registerForm">
+
+
+        <div class="input-box">
+
+            <label>Full Name</label>
+
+            <input
+            type="text"
+            id="registerName"
+            placeholder="Enter Full Name"
+            required>
+
+        </div>
+
+
+        <div class="input-box">
+
+            <label>Email</label>
+
+            <input
+            type="email"
+            id="registerEmail"
+            placeholder="Enter Email"
+            required>
+
+        </div>
+
+
+        <div class="input-box">
+
+            <label>Mobile Number</label>
+
+            <input
+            type="tel"
+            id="registerMobile"
+            placeholder="Enter Mobile Number"
+            maxlength="10"
+            required>
+
+        </div>
+
+
+        <div class="input-box">
+
+            <label>Password</label>
+
+            <input
+            type="password"
+            id="registerPassword"
+            placeholder="Create Password"
+            required>
+
+        </div>
+
+
+        <div class="input-box">
+
+            <label>Confirm Password</label>
+
+            <input
+            type="password"
+            id="confirmPassword"
+            placeholder="Confirm Password"
+            required>
+
+        </div>
+
+
+        <button
+        type="submit"
+        class="main-btn">
+
+            Create Account
+
+        </button>
+
+
+        <div
+        class="error"
+        id="registerError">
+
+        </div>
+
+
+        <div
+        class="success"
+        id="registerSuccess">
+
+            Account Created Successfully
+
+        </div>
+
+
+    </form>
+
+
+    <div class="register">
+
+        Already have an account?
+
+        <a
+        href="#"
+        onclick="showLogin()">
+
+            Sign In
+
+        </a>
+
+    </div>
+
+</div>
+
+
+</div>
+
+</div>
+
+
+<script>
+
+/* =========================
+   SHOW REGISTER
+========================= */
+
+function showRegister(){
+
+    event.preventDefault();
+
+    document.getElementById("loginSection").style.display = "none";
+
+    document.getElementById("registerSection").style.display = "block";
+
+    document.getElementById("leftText").innerHTML =
+    "Create Your Account<br>Start Shopping with NovaCart";
+
+}
+
+
+/* =========================
+   SHOW LOGIN
+========================= */
+
+function showLogin(){
+
+    event.preventDefault();
+
+    document.getElementById("registerSection").style.display = "none";
+
+    document.getElementById("loginSection").style.display = "block";
+
+    document.getElementById("leftText").innerHTML =
+    "Welcome Back<br>Login to Continue Shopping";
+
+}
+
+
+/* =========================
+   CREATE ACCOUNT
+========================= */
+
+document.getElementById("registerForm").addEventListener("submit",function(e){
+
+    e.preventDefault();
+
+
+    let name =
+    document.getElementById("registerName").value.trim();
+
+    let email =
+    document.getElementById("registerEmail").value.trim();
+
+    let mobile =
+    document.getElementById("registerMobile").value.trim();
+
+    let password =
+    document.getElementById("registerPassword").value;
+
+    let confirmPassword =
+    document.getElementById("confirmPassword").value;
+
+
+    let error =
+    document.getElementById("registerError");
+
+    let success =
+    document.getElementById("registerSuccess");
+
+
+    error.style.display = "none";
+
+    success.style.display = "none";
+
+
+    /* Mobile Validation */
+
+    if(!/^[0-9]{10}$/.test(mobile)){
+
+        error.innerText =
+        "Please enter a valid 10 digit mobile number.";
+
+        error.style.display = "block";
+
+        return;
+
+    }
+
+
+    /* Password Validation */
+
+    if(password.length < 6){
+
+        error.innerText =
+        "Password must be at least 6 characters.";
+
+        error.style.display = "block";
+
+        return;
+
+    }
+
+
+    /* Confirm Password */
+
+    if(password !== confirmPassword){
+
+        error.innerText =
+        "Passwords do not match.";
+
+        error.style.display = "block";
+
+        return;
+
+    }
+
+
+    /* Check Existing Account */
+
+    let users =
+    JSON.parse(localStorage.getItem("novaUsers")) || [];
+
+
+    let existingUser =
+    users.find(user => user.email === email);
+
+
+    if(existingUser){
+
+        error.innerText =
+        "This email is already registered.";
+
+        error.style.display = "block";
+
+        return;
+
+    }
+
+
+    /* Create User */
+
+    let newUser = {
+
+        name:name,
+
+        email:email,
+
+        mobile:mobile,
+
+        password:password
+
+    };
+
+
+    users.push(newUser);
+
+
+    localStorage.setItem(
+        "novaUsers",
+        JSON.stringify(users)
+    );
+
+
+    success.style.display = "block";
+
+
+    document.getElementById("registerForm").reset();
+
+
+    setTimeout(function(){
+
+        showLogin();
+
+        document.getElementById("email").value = email;
+
+    },1500);
+
+});
+
+
+/* =========================
+   LOGIN
+========================= */
+
+document.getElementById("loginForm").addEventListener("submit",function(e){
+
+    e.preventDefault();
+
+
+    let email =
+    document.getElementById("email").value.trim();
+
+    let pass =
+    document.getElementById("password").value;
+
+
+    let error =
+    document.getElementById("loginError");
+
+    let success =
+    document.getElementById("loginSuccess");
+
+
+    error.style.display = "none";
+
+    success.style.display = "none";
+
+
+    /* Admin Login */
+
+    if(email === "admin@gmail.com" && pass === "123456"){
+
+        success.innerText =
+        "Login Successful";
+
+        success.style.display = "block";
+
+
+        localStorage.setItem(
+            "novaLoggedIn",
+            "admin"
+        );
+
+
+        setTimeout(function(){
+
+            window.location.href = "index.html";
+
+        },1200);
+
+
+        return;
+
+    }
+
+
+    /* Registered User Login */
+
+    let users =
+    JSON.parse(localStorage.getItem("novaUsers")) || [];
+
+
+    let user =
+    users.find(function(u){
+
+        return u.email === email &&
+               u.password === pass;
+
+    });
+
+
+    if(user){
+
+        success.innerText =
+        "Welcome " + user.name + "! Login Successful";
+
+        success.style.display = "block";
+
+
+        localStorage.setItem(
+            "novaLoggedIn",
+            user.email
+        );
+
+
+        localStorage.setItem(
+            "novaUserName",
+            user.name
+        );
+
+
+        setTimeout(function(){
+
+            window.location.href = "index.html";
+
+        },1200);
+
+    }
+
+    else{
+
+        error.innerText =
+        "Invalid Email or Password";
+
+        error.style.display = "block";
+
+    }
+
+});
+
+
+/* =========================
+   FORGOT PASSWORD
+========================= */
+
+function forgotPassword(){
+
+    event.preventDefault();
+
+    alert(
+        "Forgot Password feature will be added with Email/OTP verification."
+    );
+
+}
+
+</script>
+
+
+</body>
+
+</html>
